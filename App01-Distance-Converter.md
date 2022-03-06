@@ -44,18 +44,29 @@ Only one of the the following features is required to achieve an outstanding app
 ## Required Screen Shots
 ### Screen Shot 1 
 One Sample Conversion with valid data
-*The student must replace this screen shot with a similar one containing their name.*
 
-![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%203%20Conversion.png)
+![Screen Shot](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/ConsoleAppProject/App01/Screenshots/screenshot_1.png)
+
 ### Screen Shot 2 
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
 and the system display a sensible error message and prompts the user again.
+
+![Screen Shot](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/ConsoleAppProject/App01/Screenshots/Screenshot_2.1.png)
+![Screen Shot](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/ConsoleAppProject/App01/Screenshots/screenshot_2.2.png)
+
 ### Screen Shot 3
 Entering an invalid choice of distance unit.
 If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
+
+![Screen Shot](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/ConsoleAppProject/App01/Screenshots/screenshot_3png)
+
 ### Screen Shot 4
 Screen shots showing that the outstanding features are working
+
+![Screen Shot](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/ConsoleAppProject/App01/Screenshots/screenshot_4.1.png)
+![Screen Shot](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/ConsoleAppProject/App01/Screenshots/screenshot_4.2.png)
+![Screen Shot](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/ConsoleAppProject/App01/Screenshots/screenshot_4.3.png)
 
 ## Feature Testing
 ### Unit Testing (50% of Testing)
@@ -68,24 +79,24 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 2.0 | 10560 |  | |
-| 02 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 03 | Miles to Metres | metres = 2.0 | 3218.69 |  | |
-| 04 | Metres to Miles | metres = 3218.69 | 2.0 |  | |
-| 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 01 | Miles to Feet | miles = 2.0 | 10560 | 10560 Feet | |
+| 02 | Feet to Miles | feet = 10560 | 2.0 | 2 Miles | |
+| 03 | Miles to Metres | miles = 2.0 | 3218.69 | 3218.68 metres | *The Result had a error of 0.01* |
+| 04 | Metres to Miles | metres = 3218.69 | 2.0 | 2.000006213727367 miles | *The Result had a error of approximately 0.000006*|
+| 05 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56 feet | *The Result had a error of 0.00168* |
+| 06 | Feet to Metres | feet = 6.56168 | 2.0 | 2 metres | |
 
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
-| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
+| 01 | Invalid distance | miles = 1.0m | Error Message & repeat| Error Message Produced | |
+| 02 | Invalid distance | miles = -50 | Error Message & repeat | Error Message Produced | |
+| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat | Error Message Produced | |
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. The application should allow to change units or cancel conversions.
+2. The unit selection is short. Should have more than 3 units.
+3. Expand the converter to other type of units like weight or currency.
+4. The application does not always round the results. There should be an option to round results for a less precise output but, a more processing efficient app.
+5. Develop a more intuitive and complete web application. Example: Allow to invert conversion units.
