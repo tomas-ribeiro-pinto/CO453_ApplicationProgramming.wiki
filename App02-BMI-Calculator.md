@@ -73,11 +73,11 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 |:---:|-----|------|------|------|------|
 | 01 | Underweight | height = 1.625, weight = 45.5 | BMI = 17 | 17.2 |  |
 | 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 | 17.8 |  |
-| 03 | Normal min | height = 1.625, weight = 50 | BMI = 18 | 18.9 |  |
-| 04 | Normal | height = 1.625, weight = 52.3 | BMI = 18 | 19.8 |  |
+| 03 | Normal min | height = 1.625, weight = 50 | BMI = 18 | 18.9 | BMI is 19 and not 18 |
+| 04 | Normal | height = 1.625, weight = 52.3 | BMI = 19 | 19.8 | BMI is 20 and not 19 |
 | 05 | Normal max | height = 1.701, weight = 70.5 | BMI = 24 | 24.4 |  |
 | 06 | Overweight min | height = 1.625, weight = 72.7 | BMI = 25 | 25.1 |  |
-| 07 | Overweight | height = 1.701, weight = 75 | BMI = 25 | 25.9 |  |
+| 07 | Overweight | height = 1.701, weight = 75 | BMI = 25 | 25.9 | BMI is 26 and not 25 |
 | 08 | Overweight max | height = 1.701, weight = 68.2 | BMI = 29 | 29.4 |  |
 | 09 | Obese min | height = 1.524, weight = 70.5 | BMI = 30 | 30.4 |  |
 | 10 | Obese | height = 1.524, weight = 72.7 | BMI = 31 | 31.3 |  |
@@ -85,11 +85,11 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 12 | Extremely Obese min | height = 1.524, weight = 93.2 | BMI = 40 | 40.1 |  |
 | 13 | Underweight | height = 64, weight = 100 | BMI = 17 | 17.2 |  |
 | 14 | Underweight max | height = 64, weight = 105 | BMI = 18 | 18 |  |
-| 15 | Normal min | height = 64, weight = 110 | BMI = 18 | 18.9 |  |
-| 16 | Normal | height = 64, weight = 115 | BMI = 18 | 19.7 |  |
+| 15 | Normal min | height = 64, weight = 110 | BMI = 18 | 18.9 | BMI is 19 and not 18 |
+| 16 | Normal | height = 64, weight = 115 | BMI = 19 | 19.7 | BMI is 20 and not 19 |
 | 17 | Normal max | height = 67, weight = 155 | BMI = 24 | 24.3 |  |
 | 18 | Overweight min | height = 67, weight = 160 | BMI = 25 | 25.1 |  |
-| 19 | Overweight | height = 67, weight = 165 | BMI = 25 | 25.8 |  |
+| 19 | Overweight | height = 67, weight = 165 | BMI = 25 | 25.8 | BMI is 26 and not 26 |
 | 20 | Overweight max | height = 60, weight = 150 | BMI = 29 | 29.3 |  |
 | 21 | Obese min | height = 60, weight = 155 | BMI = 30 | 30.3 |  |
 | 22 | Obese | height = 60, weight = 160 | BMI = 31 | 31.2 |  |
