@@ -71,8 +71,30 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### Black Box **OR** Unit Tests 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
+| 01 | Underweight | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
 | 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 03 | Normal min | height = 1.625, weight = 50 | BMI = 18 |  |  |
+| 04 | Normal | height = 1.625, weight = 52.3 | BMI = 18 |  |  |
+| 05 | Normal max | height = 1.701, weight = 70.5 | BMI = 24 |  |  |
+| 06 | Overweight min | height = 1.625, weight = 72.7 | BMI = 25 |  |  |
+| 07 | Overweight | height = 1.701, weight = 75 | BMI = 25 |  |  |
+| 08 | Overweight max | height = 1.701, weight = 68.2 | BMI = 29 |  |  |
+| 09 | Obese min | height = 1.524, weight = 70.5 | BMI = 30 |  |  |
+| 10 | Obese | height = 1.524, weight = 72.7 | BMI = 31 |  |  |
+| 11 | Obese max | height = 1.524, weight = 90.9 | BMI = 39 |  |  |
+| 12 | Extremely Obese min | height = 1.524, weight = 93.2 | BMI = 40 |  |  |
+| 13 | Underweight | height = 64, weight = 100 | BMI = 17 |  |  |
+| 14 | Underweight max | height = 64, weight = 105 | BMI = 18 |  |  |
+| 15 | Normal min | height = 64, weight = 110 | BMI = 18 |  |  |
+| 16 | Normal | height = 64, weight = 115 | BMI = 18 |  |  |
+| 17 | Normal max | height = 67, weight = 155 | BMI = 24 |  |  |
+| 18 | Overweight min | height = 67, weight = 160 | BMI = 25 |  |  |
+| 19 | Overweight | height = 67, weight = 165 | BMI = 25 |  |  |
+| 20 | Overweight max | height = 60, weight = 150 | BMI = 29 |  |  |
+| 21 | Obese min | height = 60, weight = 155 | BMI = 30 |  |  |
+| 22 | Obese | height = 60, weight = 160 | BMI = 31 |  |  |
+| 23 | Obese max | height = 60, weight = 200 | BMI = 39 |  |  |
+| 24 | Extremely Obese min | height = 60, weight = 205 | BMI = 40 |  |  |
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
