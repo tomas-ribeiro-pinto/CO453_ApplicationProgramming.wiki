@@ -39,7 +39,7 @@ Only one of the the following features is required to achieve an outstanding app
 ### Activity Diagram
 ![Activity Diagram](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/ConsoleAppProject/App01/use_case.jpg)
 ### Class Diagram
-*The student should add a Class diagram of their completed App01 here*
+![Activity Diagram](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/ConsoleAppProject/App01/Screenshots/class_diagram.png)
 
 ## Required Screen Shots
 ### Screen Shot 1 
