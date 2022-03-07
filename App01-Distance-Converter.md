@@ -72,7 +72,7 @@ Screen shots showing that the outstanding features are working
 ### Unit Testing (50% of Testing)
 For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.
 
-![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
+![Unit Testing](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/ConsoleAppProject/App01/Screenshots/test_units.png)
 
 *This screen shot needs replacing by the students own unit testing*
 
@@ -84,7 +84,7 @@ For the advanced features there should be 6 unit tests and the screen shot below
 | 03 | Miles to Metres | miles = 2.0 | 3218.69 | 3218.68 metres | *The Result had a error of 0.01* |
 | 04 | Metres to Miles | metres = 3218.69 | 2.0 | 2.000006213727367 miles | *The Result had a error of approximately 0.000006*|
 | 05 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56 feet | *The Result had a error of 0.00168* |
-| 06 | Feet to Metres | feet = 6.56168 | 2.0 | 2 metres | |
+| 06 | Feet to Metres | feet = 6.56168 | 2.0 | 2.005... metres | Minor precision error |
 
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
