@@ -24,22 +24,33 @@ The first version of this application will allow a tutor to enter a single mark 
 | 0-39 | F | Fail |
 ## Design
 ### UML: Use Case Diagram
-*to be inserted by the student*
+
+![App03](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/ConsoleAppProject/App03/Screenshots/Use%20Case%20Diagram1.jpg)
+
 ### UML: Class Diagram 
-*to be inserted by the student*
+
+![App03](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/ConsoleAppProject/App03/Screenshots/class_diagram.png)
+
 ## Testing
 
 ### Console Screen Shot
-*Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
 
-![App03](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Marks.png)
+![App03](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/ConsoleAppProject/App03/Screenshots/screenshot_1.png)
+![App03](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/ConsoleAppProject/App03/Screenshots/screenshot_2.png)
+
+### Web Version
+
+![App03](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/ConsoleAppProject/App03/Screenshots/screenshot_web_2.png)
+![App03](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/ConsoleAppProject/App03/Screenshots/screenshot_web_1.png)
+![App03](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/ConsoleAppProject/App03/Screenshots/screenshot_web_3.png)
 
 ### Results of Unit Testing
-*Unit testing screen shot to be inserted by the student*
+
+![Unit Tests](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/ConsoleAppProject/App03/Screenshots/Screenshot_tests.png)
+
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Provide a PDF or Excel export button for the user.
+2. Add a mobile phone version to mark students on the go
+3. The console version does not allow to add students, it should be refactored to add students.
+4. Add different student groups, courses and modules.
+5. Provide a Login portal for students and teachers that would have different views.
