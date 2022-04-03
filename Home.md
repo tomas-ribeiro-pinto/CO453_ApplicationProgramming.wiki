@@ -1,4 +1,4 @@
-# Student Name: Tomás Morato Roxo Ribeiro Pinto
+# Student Name: Tomás Pinto
 ## Student ID: 22021858
 
 ## Course: BSc Computing and Web Development
@@ -16,6 +16,6 @@
 ## CO453 Lesson : Mon 10:00 Derek
 1. [App01: Distance Converter](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/wiki/App01-Distance-Converter)   
 2. [App02: BMI Calculator](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/wiki/App02-BMI-Calculator)   
-3. [App03: Student Marks]()   
-4. [App04: Social Network]()
+3. [App03: Student Marks](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/wiki/App03:-Student-Marks)   
+4. [App04: Social Network](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/wiki/App04:-Social-Network---Inheritance)
 5. [App05: RPS Game]()
