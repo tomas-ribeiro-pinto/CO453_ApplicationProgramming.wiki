@@ -36,9 +36,9 @@ The user can:-
 *NONE*
 ## Evaluation (10 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Join Photos and Messages into only one Posts List
+2. Create a login portal to implement posts only published by users.
+3. The application is ready to add an edit Posts and delete comments button.
+4. Comments should be associated with a user.
+5. Add a image uploader for photos.
 
