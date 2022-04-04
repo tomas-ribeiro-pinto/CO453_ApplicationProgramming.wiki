@@ -13,14 +13,22 @@ You must add any images to an **images** folder (the hmtl naming convention fold
 ## Basic Features
 The user can:-
 1. Add a message Post to the list of posts.
+![Screenshot](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/ConsoleAppProject/App04/Screenshots/Tests/test_1.1.png)
 2. Add a photo or image Post to the list of posts.
+![Screenshot](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/ConsoleAppProject/App04/Screenshots/Tests/test_1.2.png)
 3. Display all the posts with their comments and likes
+![Screenshot](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/ConsoleAppProject/App04/Screenshots/Tests/test_3.png)
 4. Use inheritance for all posts
 ## Advanced Features
 5. Display all the posts of a particular author
+![Screenshot](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/ConsoleAppProject/App04/Screenshots/Tests/test_5.png)
 6. Remove a particular post.
+![Screenshot](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/ConsoleAppProject/App04/Screenshots/Tests/test_6.png)
 7. Add comments to a particular post.
+![Screenshot](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/ConsoleAppProject/App04/Screenshots/Tests/test_7.1.png)
+![Screenshot](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/ConsoleAppProject/App04/Screenshots/Tests/test_7.2.png)
 8. Like and unlike a particular post.
+![Screenshot](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/ConsoleAppProject/App04/Screenshots/Tests/test_8.png)
 ## Outstanding Features
 9. Web Version or Web Front End
 10. Save posts in a database
@@ -31,14 +39,10 @@ The user can:-
 
 ## Design
 ### UML: Use Case Diagram (16 marks)
-*to be inserted by the student*
+![Class Diagram](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/ConsoleAppProject/App04/Screenshots/uml.png)
 ### UML: Class Diagram (14 marks)
-*to be replaced by the student*
-![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
+![Class Diagram](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/ConsoleAppProject/App04/Screenshots/class_diagram.png)
 ## Testing (18 marks)
-*Just add a screen shot of the 9 features listed*
-### Black Box Testing
-*NONE*
 ## Evaluation (10 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Join Photos and Messages into only one Posts List
