@@ -24,6 +24,11 @@ The user can:-
 ## Outstanding Features
 9. Web Version or Web Front End
 10. Save posts in a database
+
+## Screenshots
+![Screenshot](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/ConsoleAppProject/App04/Screenshots/screenshot1.png)
+![Screenshot](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/ConsoleAppProject/App04/Screenshots/screenshot2.png)
+
 ## Design
 ### UML: Use Case Diagram (16 marks)
 *to be inserted by the student*
