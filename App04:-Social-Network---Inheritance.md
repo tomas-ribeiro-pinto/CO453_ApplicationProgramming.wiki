@@ -28,6 +28,7 @@ The user can:-
 ![Screenshot](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/ConsoleAppProject/App04/Screenshots/Tests/test_7.1.png)
 ![Screenshot](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/ConsoleAppProject/App04/Screenshots/Tests/test_7.2.png)
 8. Like and unlike a particular post.
+
 ![Screenshot](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/ConsoleAppProject/App04/Screenshots/Tests/test_8.png)
 ## Outstanding Features
 9. Web Version or Web Front End
