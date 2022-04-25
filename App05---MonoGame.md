@@ -14,7 +14,7 @@ or
    
 ![MonoGame](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05%20MonoGame.jpg)
 # General Game Requirements
-*The student must remove these general features and replace them with a specific game summary and list of proposed specific game features to gain the marks.  The deadline is Week 11*
+'Super Rusty' is a game inspired in the 'Super Mario World' version. In this game, Rusty (university's mascot) has to collect as many beer bottles as possible however, if Rusty hits a policeman he gets arrested and a game is lost.
 
 The game must contain the following basic general features
 ## Basic Features
@@ -34,10 +34,12 @@ The game must contain the following basic general features
 11. The game contains sound effects
 12. The game contains music
 
-# Game Use Case Diagram (20 Marks)
-*This must include all the proposed features, your tutor must mark it in week 11 before coding starts*
-# Use Case Descriptions (20 Marks)
-*This must be created before coding starts and you tutor should mark it before you start coding in week 11*
+# Game Use Case Diagram and Descriptions (20 Marks)
+![Use Case Diagram](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/App05%20resources/use_case_diagram.png)
+
+The player can move forward, back and jump. 
+If the player hits an enemy or it reaches the end of the map, the game ends.
+ 
 # Game Class Diagram (10 marks)
 *Game Class and Controllers: This must be reverse engineered after coding is completed*
 # Game Class Diagram (10 marks)
