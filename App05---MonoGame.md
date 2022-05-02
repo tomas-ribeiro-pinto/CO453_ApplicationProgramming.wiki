@@ -11,28 +11,28 @@ Come back from Easter with a selected game outline.   You can start the game fro
 or    
 [ App05 MonoGame Template for Mac IOS](https://github.com/BNU-CO453/MacApp05Game)      
 [Blank MonoGame using OpenGL for Mac and Windows](https://github.com/BNU-CO453/MonoGameOpenGL.git)
-   
-![MonoGame](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05%20MonoGame.jpg)
+
 # General Game Requirements
-'Super Rusty' is a game inspired in the 'Super Mario World' version. In this game, Rusty (university's mascot) has to collect as many beer bottles as possible however, if Rusty hits a policeman he gets arrested and a game is lost.
+'Super Rusty' is a game inspired in the 'Super Mario World' version. In this game, Rusty (university's mascot) has to collect as many beer bottles as possible and reach the end of the map however, if Rusty hits a policeman he gets arrested and a game is lost.
 
 The game must contain the following basic general features
 ## Basic Features
-1. The player can move a character around the screen to accomplish some objective.
-2. Other moving objects/characters will try to stop the player accomplishing their objective.
-3. As the player proceeds their score can be increased by certain acts.
-4. As the player proceeds their time/health/energy or some other attribute will be decreased by certain acts.
+1. The player can move back, forward, jump. 
+2. Police NPC's spawning to prevent player from winning.
+3. As the player proceeds their score can be increased by picking beer bottles.
+4. If the player hits a police NPC, it loses one life.
 5. There should be graphical setting or background for the game.
 
 ## Advanced Features
-6. The game contains fixed objects such as walls, trees, rocks.
-7. The game should contain collision detection between the player object and other objects
+6. The game contains fixed objects such as platforms, rocks...
+7. The game contains collision detection between the player object and other objects
 8. Some of the moving characters are animated.
 9. The game contains projectiles
 10. The game can spawn enemies
 ## Outstanding Features
 11. The game contains sound effects
 12. The game contains music
+13. The background graphics scroll.
 
 # Game Use Case Diagram and Descriptions (20 Marks)
 ![Use Case Diagram](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/App05%20resources/use_case_diagram.png)
@@ -45,8 +45,6 @@ If the player hits an enemy or it reaches the end of the map, the game ends.
 # Game Class Diagram (10 marks)
 *Sprites Inheritance: This must be reverse engineered after coding is completed*
 # Game Testing
-## Example Finished Game
-![Andrei's 3rd Game](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05Template.JPG)
 ## Screen Shots (16 Marks)
 *At least 4 screen shots Game start, middle and ending (win and lose)*
 ## Game Walkthrough (46 Marks awarded in Testing)
