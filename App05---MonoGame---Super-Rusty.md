@@ -41,19 +41,21 @@ The player can move forward, back and jump.
 If the player hits an enemy or it reaches the end of the map, the game ends.
  
 # Game Class Diagram (10 marks)
-*Game Class and Controllers: This must be reverse engineered after coding is completed*
-# Game Class Diagram (10 marks)
-*Sprites Inheritance: This must be reverse engineered after coding is completed*
+![Class Diagram](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/App05%20resources/class_diagram.png)
+
 # Game Testing
 ## Screen Shots (16 Marks)
-*At least 4 screen shots Game start, middle and ending (win and lose)*
+![Game1](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/App05%20resources/test1.png)
+![Game2](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/App05%20resources/test2.png)
+![Game3](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/App05%20resources/test3.png)
+![Game4](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/blob/master/App05%20resources/test4.png)
+
 ## Game Walkthrough (46 Marks awarded in Testing)
 *A live demonstration or video of winning the game*
-*An live demonstration or video example of loosing the game*
+*A live demonstration or video example of loosing the game*
 # Evaluation (20 Marks)
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Add more levels and record player's progress.
+2. Record higher scores in a list at the end.
+3. Some code needs to be refactored to be more readable and maintainable for future releases.
+4. Add more features like shooting abilities, more enemies on top of blocks in a refactored way.
+5. Improve collision detection to prevent jumping and other bugs.
