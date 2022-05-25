@@ -18,4 +18,4 @@
 2. [App02: BMI Calculator](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/wiki/App02-BMI-Calculator)   
 3. [App03: Student Marks](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/wiki/App03:-Student-Marks)   
 4. [App04: Social Network](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/wiki/App04:-Social-Network---Inheritance)
-5. [App05: Super Rusty Game](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/wiki/App05---MonoGame)
+5. [App05: Super Rusty Game](https://github.com/tomas-ribeiro-pinto/CO453_ApplicationProgramming/wiki/App05---MonoGame---Super-Rusty)
